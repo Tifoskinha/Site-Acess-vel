@@ -1,0 +1,125 @@
+/* Importando fontes */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+/* Definindo variáveis */
+:root {
+    --laranja-claro: #FF6F3C; /* mais vibrante */
+    --laranja-escuro: #FF3B00; /* mais forte */
+    --roxo-vibrante: #8E44AD;
+    --azul-vibrante: #3498DB;
+    --fundo-claro: #FDF6F0;
+    --texto-principal: #222222;
+    --cor-fundo: #FFFFFF;
+    --cor-contraste: #111111;
+    --font-size-base: 1rem;
+    --sombra-suave: rgba(0, 0, 0, 0.15);
+}
+
+/* Estilo para o body */
+body {
+    font-size: var(--font-size-base);
+    font-family: 'Montserrat', sans-serif;
+    color: var(--texto-principal);
+    background-color: var(--fundo-claro);
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: var(--cor-fundo);
+    box-shadow: 0 4px 15px var(--sombra-suave);
+}
+
+/* Links de navegação */
+.nav-link {
+    color: var(--laranja-escuro);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: var(--laranja-claro);
+    transform: scale(1.05);
+}
+
+/* Estilo de início da página */
+.inicio-fundo {
+    background-image: url('img/4965007.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 50px; /* arredondamento mais moderno */
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+    box-shadow: 0 10px 25px var(--sombra-suave);
+}
+
+/* Estilo para a imagem de início */
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 18rem;
+    width: 45rem;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px var(--sombra-suave);
+}
+
+/* Conteúdo à esquerda na seção de início */
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    color: var(--cor-contraste);
+    text-shadow: 1px 1px 2px var(--laranja-claro);
+}
+
+/* Botão principal de início */
+.botao-inicio {
+    background: linear-gradient(90deg, var(--laranja-claro), var(--laranja-escuro));
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #fff;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px var(--sombra-suave);
+}
+
+.botao-inicio:hover,
+.botao-inicio:focus {
+    background: linear-gradient(90deg, var(--laranja-escuro), var(--laranja-claro));
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+/* Título de boas-vindas */
+.display-4 {
+    font-family: 'Lemon', cursive;
+    text-shadow: -5px 5px var(--laranja-claro), 2px 2px var(--roxo-vibrante);
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--cor-contraste);
+}
+
+/* Seção de Tropicália */
+#tropicalia {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    background: linear-gradient(135deg, var(--roxo-vibrante), var(--azul-vibrante));
+    color: #fff;
+    border-radius: 40px;
+    box-shadow: 0 10px 25px var(--sombra-suave);
+    padding: 4rem;
+}

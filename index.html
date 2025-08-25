@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guia Fácil - Serviços Públicos Simplificados</title>
+
+  <!-- Fonte legível e acessível -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet" />
+
+  <style>
+    /* CSS básico para acessibilidade */
+    body {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 18px;
+      line-height: 1.6;
+      background-color: #fff;
+      color: #222;
+      margin: 0;
+      padding: 0;
+    }
+
+    header,
+    main,
+    footer {
+      max-width: 900px;
+      margin: auto;
+      padding: 1rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      background-color: #004a99;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+
+    nav a {
+      color: white;
+      font-weight: 700;
+      font-size: 1.2rem;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+    }
+
+    nav a:focus,
+    nav a:hover {
+      background-color: #003366;
+      outline: 3px solid #ffd500;
+    }
+
+    h1, h2 {
+      color: #004a99;
+    }
+
+    button {
+      font-size: 1.25rem;
+      padding: 0.5rem 1rem;
+      margin: 0.2rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background-color: #007bff;
+      color: white;
+    }
+
+    button:focus,
+    button:hover {
+      background-color: #0056b3;
+      outline: 3px solid #ffd500;
+    }
+
+    section {
+      margin-bottom: 2rem;
+      padding: 1rem;
+      background-color: #f0f8ff;
+      border-radius: 8px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+      margin: 1rem 0;
+    }
+
+    label {
+      font-weight: 600;
+      display: block;
+      margin-top: 1rem;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      font-size: 1rem;
+      padding: 0.6rem;
+      border: 2px solid #004a99;
+      border-radius: 6px;
+      margin-top: 0.3rem;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    footer {
+      text-align: center;
+      font-style: italic;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+      color: #555;
+    }
+
+    /* Alto contraste */
+    body.high-contrast {
+      background-color: black;
+      color: yellow;
+    }
+
+    body.high-contrast nav {
+      background-color: black;
+      border: 2px solid yellow;
+    }
+
+    body.high-contrast nav a {
+      color: yellow;
+    }
+
+    body.high-contrast button {
+      background-color: yellow;
+      color: black;
+      border: 2px solid yellow;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav aria-label="Menu principal">
+      <a href="#inicio" role="link" tabindex="0">Início</a>
+      <a href="#servicos" role="link" tabindex="0">Serviços</a>
+      <a href="#contato" role="link" tabindex="0">Contato</a>
+
+      <!-- Botões de acessibilidade -->
+      <div aria-label="Ajustes de acessibilidade">
+        <button id="btn-aumentar-fonte" aria-label="Aumentar tamanho da fonte">A +</button>
+        <button id="btn-diminuir-fonte" aria-label="Diminuir tamanho da fonte">A -</button>
+        <button id="btn-contraste" aria-pressed="false" aria-label="Ativar modo alto contraste">Alto Contraste</button>
+        <button id="btn-ler" aria-label="Ler conteúdo da página">🔊 Ler</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" tabindex="0" aria-label="Seção de boas-vindas">
+      <h1>Bem-vindo ao Guia Fácil</h1>
+      <p>Seu site para entender e acessar serviços públicos de forma simples e rápida.</p>
+      <img src="img/servicos-publicos.jpg" alt="Ilustração de pessoas acessando serviços públicos" />
+      <a href="#servicos" role="button" style="background-color:#004a99; color:#fff; padding: 0.75rem 1.5rem; border-radius: 8px; text-decoration:none; font-weight:bold;">Conheça nossos serviços</a>
+    </section>
+
+    <section id="servicos" tabindex="0" aria-label="Seção de serviços públicos">
+      <h2>Serviços mais procurados</h2>
+      <article>
+        <h3>Como tirar segunda via do RG</h3>
+        <p>Saiba o passo a passo para solicitar a segunda via do seu RG com facilidade.</p>
+        <img src="img/segunda-via-rg.jpg" alt="Documento de identidade - RG" />
+      </article>
+      <article>
+        <h3>Agendar atendimento no INSS</h3>
+        <p>Veja como agendar seu atendimento no INSS pela internet ou telefone.</p>
+        <img src="img/atendimento-inss.jpg" alt="Pessoa utilizando telefone para agendar atendimento" />
+      </article>
+      <article>
+        <h3>Como emitir certidão de nascimento</h3>
+        <p>Passo a passo simples para emitir sua certidão de nascimento online.</p>
+        <img src="img/certidao-nascimento.jpg" alt="Certidão de nascimento com carimbo oficial" />
+      </article>
+    </section>
+
+    <section id="contato" tabindex="0" aria-label="Formulário de contato">
+      <h2>Entre em contato</h2>
+      <form>
+        <label for="nome">Nome completo</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Digite seu email" required />
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+
+        <button type="submit" aria-label="Enviar mensagem">Enviar mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Acesse nossas redes sociais:</p>
+    <a href="https://wa.me" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">WhatsApp</a> |
+    <a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noopener noreferrer">Instagram</a> |
+    <a href="https://tiktok.com" aria-label="TikTok" target="_blank" rel="noopener noreferrer">TikTok</a>
+    <p>Desenvolvido por Start by Alura. Projeto fictício sem fins comerciais.</p>
+  </footer>
+
+  <script>
+    // Controle de aumento/diminuição da fonte
+    const btnAumentar = document.getElementById('btn-aumentar-fonte');
+    const btnDiminuir = document.getElementById('btn-diminuir-fonte');
+    const btnContraste = document.getElementById('btn-contraste');
+    const btnLer = document.getElementById('btn-ler');
+
+    let tamanhoFonte = 18; // base
+
+    btnAumentar.addEventListener('click', () => {
+      if (tamanhoFonte < 28) {
+        tamanhoFonte += 2;
+        document.body.style.fontSize = tamanhoFonte + 'px';
+      }
+    });
+
+    btnDiminuir.addEventListener('click', () => {
+      if (tamanhoFonte > 12) {
+        tamanhoFonte -= 2;
+        document.body.style.fontSize = tamanhoFonte + 'px';
+      }
+    });
+
+    btnContraste.addEventListener('click', () => {
+      document.body.classList.toggle('high-contrast');
+      const ativo = document.body.classList.contains('high-contrast');
+      btnContraste.setAttribute('aria-pressed', ativo);
+    });
+
+    btnLer.addEventListener('click', () => {
+      const texto = document.querySelector('main').innerText;
+      if ('speechSynthesis' in window) {
+        const utterance = new SpeechSynthesisUtterance(texto);
+        utterance.lang = 'pt-BR';
+        speechSynthesis.speak(utterance);
+      } else {
+        alert('Leitura em voz alta não suportada neste navegador.');
+      }
+    });
+  </script>
+</body>
+
+</html>
